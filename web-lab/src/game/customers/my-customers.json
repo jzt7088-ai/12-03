@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "name": "趕課小葵",
+    "intro": "下堂課快開始的學生",
+    "budget": 60,
+    "wants": ["招牌鍋貼"],
+    "hates": null,
+    "days": [1, 2, 3, 4, 5],
+    "count": 6,
+    "lines": {
+      "bought": "吃到了，趕課有力氣！",
+      "hated_on_menu": "這味道我不行，先走。",
+      "not_on_menu": "想吃的沒上架，得換店了。",
+      "sold_out": "賣光了？下課來太晚。",
+      "too_expensive": "超過午餐預算，先省下來。"
+    }
+  },
+  {
+    "name": "社團阿栗",
+    "intro": "練習前來吃午餐的社員",
+    "budget": 100,
+    "wants": ["玉米鍋貼", "酸辣湯"],
+    "hates": "韭菜鍋貼",
+    "days": [1, 3, 5],
+    "count": 5,
+    "lines": {
+      "bought": "吃飽了，等等練習見！",
+      "hated_on_menu": "有韭菜味，我先去別家。",
+      "not_on_menu": "想吃的沒上架，改天來。",
+      "sold_out": "練習前竟然賣完了！",
+      "too_expensive": "超過我的午餐預算了。"
+    }
+  },
+  {
+    "name": "圖書館小墨",
+    "intro": "讀書讀到忘記吃飯",
+    "budget": 80,
+    "wants": ["韭菜鍋貼", "豆漿"],
+    "hates": null,
+    "days": [2, 4, 5],
+    "count": 4,
+    "lines": {
+      "bought": "吃完再回去讀書。",
+      "hated_on_menu": "這道我不喜歡，改天來。",
+      "not_on_menu": "想吃的沒上架，好可惜。",
+      "sold_out": "讀完書才來，賣完了。",
+      "too_expensive": "預算不夠，先回去讀書。"
+    }
+  }
+]
