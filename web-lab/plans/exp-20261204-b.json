@@ -1,0 +1,131 @@
+{
+  "name": "exp exp-20261204-b",
+  "pack": "official",
+  "days": [
+    {
+      "items": [
+        {
+          "name": "招牌鍋貼",
+          "qty": 10,
+          "price": 60
+        },
+        {
+          "name": "韭菜鍋貼",
+          "qty": 6,
+          "price": 60
+        },
+        {
+          "name": "玉米鍋貼",
+          "qty": 2,
+          "price": 70
+        },
+        {
+          "name": "紅茶",
+          "qty": 10,
+          "price": 20
+        }
+      ],
+      "promoCost": 0
+    },
+    {
+      "items": [
+        {
+          "name": "招牌鍋貼",
+          "qty": 10,
+          "price": 60
+        },
+        {
+          "name": "韭菜鍋貼",
+          "qty": 5,
+          "price": 60
+        },
+        {
+          "name": "玉米鍋貼",
+          "qty": 4,
+          "price": 70
+        },
+        {
+          "name": "紅茶",
+          "qty": 10,
+          "price": 20
+        }
+      ],
+      "promoCost": 0
+    },
+    {
+      "items": [
+        {
+          "name": "招牌鍋貼",
+          "qty": 22,
+          "price": 60
+        },
+        {
+          "name": "韭菜鍋貼",
+          "qty": 5,
+          "price": 60
+        },
+        {
+          "name": "玉米鍋貼",
+          "qty": 2,
+          "price": 70
+        },
+        {
+          "name": "紅茶",
+          "qty": 10,
+          "price": 20
+        }
+      ],
+      "promoCost": 0
+    },
+    {
+      "items": [
+        {
+          "name": "招牌鍋貼",
+          "qty": 10,
+          "price": 60
+        },
+        {
+          "name": "韭菜鍋貼",
+          "qty": 5,
+          "price": 60
+        },
+        {
+          "name": "玉米鍋貼",
+          "qty": 4,
+          "price": 70
+        },
+        {
+          "name": "紅茶",
+          "qty": 9,
+          "price": 20
+        }
+      ],
+      "promoCost": 0
+    },
+    {
+      "items": [
+        {
+          "name": "招牌鍋貼",
+          "qty": 12,
+          "price": 60
+        },
+        {
+          "name": "韭菜鍋貼",
+          "qty": 6,
+          "price": 60
+        },
+        {
+          "name": "玉米鍋貼",
+          "qty": 13,
+          "price": 70
+        },
+        {
+          "name": "紅茶",
+          "qty": 10,
+          "price": 20
+        }
+      ],
+      "promoCost": 0
+    }
+  ]
+}

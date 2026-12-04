@@ -1,9 +1,16 @@
 {
-  "//": "專案層 MCP 設定。用 Claude Code 打開這個資料夾時會問你是否啟用；啟用後輸入 /mcp 應該看到 chrome-devtools。它讓 AI 能自己打開 http://localhost:5180、操作遊戲、讀 console、截圖。",
+  "//": "專案層 MCP 設定。Windows 學校電腦使用 npx.cmd，-y 避免首次下載時等待互動確認。Claude Code 啟用後輸入 /mcp，應看到 chrome-devtools 和 memory。記憶檔放在使用者主目錄，避免存進專案或 npx 快取。",
   "mcpServers": {
     "chrome-devtools": {
-      "command": "npx",
-      "args": ["chrome-devtools-mcp@latest"]
+      "command": "npx.cmd",
+      "args": ["-y", "chrome-devtools-mcp@latest"]
+    },
+    "memory": {
+      "command": "npx.cmd",
+      "args": ["-y", "@modelcontextprotocol/server-memory"],
+      "env": {
+        "MEMORY_FILE_PATH": "~/gyoza-game-memory.jsonl"
+      }
     }
   }
 }
